@@ -4,4 +4,6 @@ The main tasks that we are doing here are - 1)Find the nearby beacons and check 
 
 Beacons can be configured using Google provided android application called Beacon Tools or the manufacturer provided app. In our case, we use the Accent systems provided configuration app called iBKS Config tool. With the help of this app we can rename the beacon, set its uuid.
 
+![](https://user-images.githubusercontent.com/17603441/28023628-b3f35c4c-658e-11e7-9522-00304523414a.png)
+
 
